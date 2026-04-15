@@ -1,0 +1,306 @@
+button.NavbarDesktop_collapseButton__XQh9d {
+    display: none;
+}
+
+
+a.UserProfile_plusLink__NhVsU {
+    display: none;
+}
+
+div.NavbarDesktopUserWidget_userProfileContainer__ha3Tm {
+    order: 2;
+}
+
+div.NavbarDesktop_pinsList___jXIM {
+    order: 3;
+}
+
+
+div.NavbarDesktop_user__dzbuH {
+    margin-top: calc(var(--ym-spacer-size-xs) / 2);
+}
+
+div.UserID-Wrapper {
+    --user-id-size: 22px !important; /* параметр задаётся в html, требуется important */
+    margin: 5px;
+}
+
+div.NavbarDesktop_user__dzbuH {
+    padding-left: 20px;
+}
+
+div.UserProfile_root__vFuOj {
+    gap: var(--ym-spacer-size-xs);
+}
+
+section.PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN {
+    grid-area: navbar;
+    position: absolute !Important;
+    bottom: 2px;
+    left: 2px;
+    width: 300px !Important;
+    padding-bottom: 8px;
+}
+.ChangeTimecodeBackground_root__B89FS {
+	width: 100%;
+	position: absolute;
+	padding:0 60px;
+	
+	top: 77%;
+}
+.ChangeTimecodeBackground_backgroundProgressbar__hT_QP:before {
+	background-color: #fff;
+	border-radius: 10px
+}
+.ChangeTimecodeBackground_backgroundProgressbar__hT_QP {
+	width: calc(100% - 120px)
+	
+}
+.ChangeTimecodeBackground_slider__Jdu3l {
+	padding: 0 60px;
+}
+.ChangeTimecodeBackground_progressbar__M93Ie {
+	overflow: hidden
+}
+.NavbarDesktop_root__scYzp {
+    align-items: start;
+}
+
+div.NavbarDesktop_pinsList___jXIM {
+    padding-bottom: calc(276px - var(--ym-spacer-size-xs) / 2)
+}
+
+div.NavbarDesktop_pinsList___jXIM::after {
+    height: calc(var(--pins-bottom-fade-height) + 244px - var(--ym-spacer-size-xs) / 2);
+}
+
+.Navbar_root__chF4R {
+    --navbar-width: 300px;
+}
+
+
+.PlayerBar_root__cXUnU {
+    grid-template-columns: repeat(1, 100%);
+    height: fit-content;
+    -webkit-margin-before: 0 !important;
+    margin-block-start: 0 !important;
+    border-radius: 10px;
+}
+
+.PlayerBarDesktopWithBackgroundProgressBar_infoCard__i0cbW, .PlayerBarDesktopWithBackgroundProgressBar_info__YnvZ_ {
+    flex-direction: column;
+	overflow: visible;
+	width: 100%;
+}
+.NavbarDesktop_scrollableContent__OyU4P {
+	align-items: flex-start;
+	padding-top: 0;
+}
+.NavbarDesktopUserWidget_userMeta_collapsed__cSARy {
+	opacity: 1;
+}
+button.PlayerBarDesktopWithBackgroundProgressBar_trackContextMenuIcon__xBJxI svg {
+	width: 16px !Important;
+	height: 16px !important;
+}
+button.PlayerBarDesktopWithBackgroundProgressBar_trackContextMenuIcon__xBJxI {
+	    position: absolute;
+    top: 3px;
+    right: 3px;
+	border: 1px solid rgba(255, 255, 255, 0.20);
+}
+.PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN {
+    --player-cover-size: 56px !important;
+    justify-content: center;
+	height: fit-content !important;
+}
+.PlayerBarDesktopWithBackgroundProgressBar_player__ASKKs {
+	--player-cover-size: 56px !important;
+}
+
+.PlayerBarDesktopWithBackgroundProgressBar_sonata__mGFb_ {
+    gap: var(--ym-spacer-size-xs);
+    width: 100%;
+    padding: 0;
+    flex-direction: row;
+	flex-wrap: wrap;
+}
+
+.PlayerBarDesktopWithBackgroundProgressBar_infoCard__i0cbW {
+    --player-controls-preserved-width: 0px;
+    display: flex;
+    flex-direction: row;
+    margin-top: 8px;
+    width: 100%;
+}
+
+.PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN * .cpeagBA1_PblpJn8Xgtv[data-test-id="LIKE_BUTTON"] {
+	    order: 2;
+}
+.BaseSonataControlsDesktop_buttonContainer__EB404 {
+	   width: 44px;
+    height: 44px;
+    min-height: 44px;
+    min-width: 44px;
+}
+.PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN * .cpeagBA1_PblpJn8Xgtv {
+    transition: ease-in-out all 0.1s;
+    background: #ffffff09;
+	justify-content: center;
+	align-items: center;
+	border-radius: 200px;
+}
+
+.PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN * .cpeagBA1_PblpJn8Xgtv:hover {
+    background: #ffffff1f;
+    scale: 1.1;
+}
+
+.PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN * .cpeagBA1_PblpJn8Xgtv:disabled {
+    background: #ffffff00;
+}
+
+.PlayerBarDesktopWithBackgroundProgressBar_meta__FhKTC {
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: var(--ym-spacer-size-xs);
+    width: 100%;
+    padding: 26px 0 0 0;
+}
+
+div.PlayerBarDesktopWithBackgroundProgressBar_meta__FhKTC > button.cpeagBA1_PblpJn8Xgtv:nth-of-type(1) { /* кнопка текста */
+    order: 5;
+}
+.PlayerBarDesktopWithBackgroundProgressBar_meta__FhKTC > .cpeagBA1_PblpJn8Xgtv svg, .PlayerBarDesktopWithBackgroundProgressBar_meta__FhKTC > .ChangeVolume_root__HDxtA svg {
+	width: 20px !important;
+	height: 20px !important;
+}
+
+
+.PlayerBarDesktopWithBackgroundProgressBar_meta__FhKTC > .cpeagBA1_PblpJn8Xgtv button span {
+font-size: 11px;
+line-height: 1;
+}
+.PlayerBarDesktopWithBackgroundProgressBar_meta__FhKTC > .ChangeVolume_root__HDxtA  > button , .PlayerBarDesktopWithBackgroundProgressBar_meta__FhKTC > .cpeagBA1_PblpJn8Xgtv, .PlayerBarDesktopWithBackgroundProgressBar_meta__FhKTC > .cpeagBA1_PblpJn8Xgtv button  {
+	width: 36px;
+    height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+	border-radius: 200px;
+}
+.ChangeVolume_root__HDxtA {
+    order: 4;
+}
+.PlayerBarDesktopWithBackgroundProgressBar_player__ASKKs {
+	height: fit-content;
+	position: static;
+	gap:16px;
+	flex-direction: column;
+}
+
+@media only screen and (max-width: 1080px) {
+    .DefaultLayout_root__7J0wo {
+        grid-template: "navbar content" 1fr "navbar playerbar" auto/auto 1fr;
+    }
+    .PlayerBarDesktop_likeButton__LKH4K {
+        display: inline-block;
+    }
+}
+
+@media only screen and (max-width: 767.98px) {
+    .DefaultLayout_root__7J0wo {
+        grid-template: "navbar content" 1fr "navbar playerbar" auto/auto 1fr;
+    }
+
+    .desktop .DefaultLayout_root__7J0wo {
+        grid-template: "navbar content" 1fr "navbar playerbar" auto/auto 1fr;
+    }
+}
+
+.BaseSonataControlsDesktop_root__E6wjA {
+	justify-content: space-between;
+	order: 3;
+	gap: var(--ym-spacer-size-xs) !important;
+	width: 100%;
+}
+.BaseSonataControlsDesktop_sonataButtons__7vLtw {
+	gap: var(--ym-spacer-size-xs) !important;
+}
+.PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN  .UwnL5AJBMMAp6NwMDdZk {
+	max-width: 24px;
+	max-height: 24px;
+	font-size: 16px;
+}
+.PlayerBarDesktopWithBackgroundProgressBar_root__bpmwN  .JjlbHZ4FaP9EAcR_1DxF {
+	justify-content: center;
+}
+
+/* fix collapsed menu */
+div.QYIUcw5hsJgmlwLrB5fw {
+    gap: var(--ym-spacer-size-s) !important;
+}
+.Tg0CBGNTu8E6Co0PG9Re._bJdL1PXK9QiPQRUctVv {
+    -webkit-animation: none !important;
+    animation: none !important;
+}
+.Tg0CBGNTu8E6Co0PG9Re {
+    opacity: 1 !important;
+}
+div._bJdL1PXK9QiPQRUctVv {
+    -webkit-animation: none !important;
+    animation: none !important;
+}
+
+nav.NavbarDesktop_navigation__dLUGW {
+    max-width: none;
+}
+span.NavbarDesktop_title_collapsed__IH9Bc {
+    opacity: 1 !important;
+    -webkit-animation: none !important;
+    animation: none !important;
+}
+span.NavbarDesktop_title_animate__XLxaQ {
+    -webkit-animation: none !important;
+    animation: none !important;
+}
+
+div.Pin_info_collapsed__bF9ac.Pin_info_animated__AQQZk {
+    -webkit-animation: none !important;
+    animation: none !important;
+}
+div.Pin_info_animated__AQQZk {
+    -webkit-animation: none !important;
+    animation: none !important;
+}
+div.Pin_info_collapsed__bF9ac {
+    opacity: 1 !important;
+}
+
+div.NavbarDesktop_userMeta_animate__3KkeR.NavbarDesktop_userMeta_collapsed__rTdFz {
+    -webkit-animation: none !important;
+    animation: none !important;
+}
+div.NavbarDesktop_userMeta_animate__3KkeR {
+    -webkit-animation: none !important;
+    animation: none !important;
+}
+div.NavbarDesktop_userMeta_collapsed__rTdFz {
+    opacity: 1 !important;
+}
+div.UserWidget-Dialog.UserWidget-Dialog_visible {
+	    position: absolute;
+    top: 0;
+    left: 250px;
+    height: fit-content !important;
+    max-height: fit-content !important;
+}
+.UserWidget-Dialog_visible .UserWidget-Content {
+	height: fit-content !important;
+}
+.UserWidget-Dialog_platform_desktop.UserWidget-Dialog .UserWidget-Iframe {
+	max-height: 573px !important;
+}
+.NavbarDesktop_scrollableContainer__HLc9D {
+	order: 3
+}

@@ -1,0 +1,21 @@
+{
+    "name": "li.compact",
+    "image": "icon.png",
+    "banner": "banner.png",
+    "libraryLogo": "",
+    "author": "AnimeLore",
+    "description": "Compact music player theme",
+    "version": "0.2.0",
+    "css": "style.css",
+    "script": "script.js",
+    "type": "theme",
+    "tags": [
+        "compact",
+        "css",
+        "player",
+        "UI"
+    ],
+    "fromPext": true,
+    "installSource": "local",
+    "id": "068fba82e885f4c7861c0a5f"
+}
